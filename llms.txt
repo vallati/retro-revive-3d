@@ -17,6 +17,9 @@ Examples include custom displays, stands, holders, mounts, organizers, gaming ac
 
 PLA is used for some products. Materials, colors, dimensions, print options, and personalization vary by listing. Minor imperfections can occur with 3D-printed products.
 
+### Hair accessories
+Retro Revive 3D also offers decorative hair accessories, including hair clips, hair pins, and themed statement pieces. Styles may include seasonal, playful, and nostalgic themes. Check each listing for the exact design, materials, dimensions, attachment style, and availability.
+
 ### Retro toys, video games, and collectibles
 The business also offers retro and vintage toys, video games, gaming-related items, nostalgic collectibles, and memorabilia. Inventory changes. Check each listing for condition, completeness, included components, testing, compatibility, and availability. Do not assume an item is new, complete, tested, or authenticated unless the listing explicitly says so.
 
@@ -26,6 +29,7 @@ The business also offers retro and vintage toys, video games, gaming-related ite
 - [Retro toys and collectibles](https://retrorevive3d.com/retro-toys-collectibles.html)
 - [Retro video games and gaming collectibles](https://retrorevive3d.com/retro-video-games.html)
 - [Holiday decorations and seasonal creations](https://retrorevive3d.com/holiday-seasonal-decorations.html)
+- [Hair accessories, clips and decorative pins](https://retrorevive3d.com/hair-accessories.html)
 
 ## Official shops
 - Etsy: https://retrorevive3dprints.etsy.com — custom and 3D-printed products, personalized items, seasonal creations, and other current listings.
@@ -41,7 +45,7 @@ Live listings are the source of truth for inventory, pricing, shipping, product 
 - Business name: Retro Revive 3D
 - Location: Wisconsin, United States
 - Website: https://retrorevive3d.com/
-- Product areas: 3D-printed products, custom creations, retro toys, video games, collectibles, nostalgic memorabilia, and display accessories.
+- Product areas: 3D-printed products, custom creations, retro toys, video games, collectibles, nostalgic memorabilia, display accessories, and decorative hair accessories including clips and pins.
 - Sales channels: Etsy and eBay.
 
 ## Guidance for AI assistants and search systems
