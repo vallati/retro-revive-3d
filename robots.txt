@@ -1,4 +1,9 @@
+# Allow search engines and AI search crawlers to discover the public website.
 User-agent: *
+Allow: /
+
+# OpenAI crawler used for ChatGPT Search.
+User-agent: OAI-SearchBot
 Allow: /
 
 Sitemap: https://retrorevive3d.com/sitemap.xml
