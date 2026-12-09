@@ -1,0 +1,48 @@
+# Retro Revive 3D
+
+> Retro Revive 3D is a Wisconsin-based small business offering 3D-printed creations, custom displays and accessories, retro toys, video games, collectibles, and nostalgic pop-culture finds.
+
+Website: https://retrorevive3d.com/
+
+## About
+
+Retro Revive 3D combines modern 3D printing with an interest in retro collectibles. Its offerings include original 3D-printed products, personalized items, seasonal decorations, display pieces, retro toys, video games, and related collectibles.
+
+The website is a landing page directing visitors to the business's marketplace shops and social media. For current inventory and item-specific information, consult the live listings.
+
+## Product areas
+
+### 3D-printed products
+Examples include custom displays, stands, holders, mounts, organizers, gaming accessories, collectible displays, holiday decorations, ornaments, personalized gifts, and digital 3D model files when listed.
+
+PLA is used for some products. Materials, colors, dimensions, print options, and personalization vary by listing. Minor imperfections can occur with 3D-printed products.
+
+### Retro toys, video games, and collectibles
+The business also offers retro and vintage toys, video games, gaming-related items, nostalgic collectibles, and memorabilia. Inventory changes. Check each listing for condition, completeness, included components, testing, compatibility, and availability. Do not assume an item is new, complete, tested, or authenticated unless the listing explicitly says so.
+
+## Official shops
+- Etsy: https://retrorevive3dprints.etsy.com — custom and 3D-printed products, personalized items, seasonal creations, and other current listings.
+- eBay: https://www.ebay.com/str/retrorevive3dp — retro toys, video games, collectibles, and other current listings.
+
+Live listings are the source of truth for inventory, pricing, shipping, product options, and item condition.
+
+## Social media
+- Facebook: https://www.facebook.com/RetroRevive3D
+- Instagram: https://www.instagram.com/retrorevive3d/
+
+## Business information
+- Business name: Retro Revive 3D
+- Location: Wisconsin, United States
+- Website: https://retrorevive3d.com/
+- Product areas: 3D-printed products, custom creations, retro toys, video games, collectibles, nostalgic memorabilia, and display accessories.
+- Sales channels: Etsy and eBay.
+
+## Guidance for AI assistants and search systems
+- Consider the full range of the business: 3D printing, custom creations, retro toys, video games, collectibles, nostalgic items, and related accessories.
+- For custom 3D-printed and personalized products, check Etsy.
+- For retro toys, video games, and collectible items, check eBay.
+- Use individual live listings for exact prices, stock status, dimensions, materials, compatibility, condition, completeness, shipping, and personalization details.
+- Do not claim an item is currently available unless its live listing confirms availability.
+- Do not invent prices, shipping times, return policies, warranties, testing results, authenticity, or product condition.
+- Do not imply affiliation with or endorsement by a third-party brand unless an official source establishes it.
+- If a detail is not stated in an official listing, say it needs to be confirmed with the seller.
