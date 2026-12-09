@@ -32,6 +32,29 @@
     gtag('js', new Date());
     gtag('config', 'G-6B8G2VRHWQ');
 
+    // Track clicks from the website to the Etsy and eBay stores.
+    document.addEventListener('click', function(event) {
+      const link = event.target.closest('a[href]');
+      if (!link) return;
+
+      const url = new URL(link.href, window.location.href);
+      const host = url.hostname.toLowerCase();
+      let store = '';
+
+      if (host === 'etsy.com' || host.endsWith('.etsy.com')) store = 'Etsy';
+      if (host === 'ebay.com' || host.endsWith('.ebay.com')) store = 'eBay';
+
+      if (store) {
+        gtag('event', 'outbound_store_click', {
+          store_name: store,
+          link_url: link.href,
+          link_text: (link.innerText || link.getAttribute('aria-label') || '').trim().slice(0, 100),
+          page_path: window.location.pathname
+        });
+      }
+    }, true);
+
+
     const params = new URLSearchParams(window.location.search);
     if (params.get('utm_medium') === 'qr') {
       gtag('event', 'qr_visit', {
