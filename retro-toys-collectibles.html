@@ -25,6 +25,21 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"CollectionPage","name":"Retro Toys & Collectibles","url":"https://retrorevive3d.com/retro-toys-collectibles.html","isPartOf":{"@type":"WebSite","name":"Retro Revive 3D","url":"https://retrorevive3d.com/"},"about":{"@type":"Organization","name":"Retro Revive 3D","url":"https://retrorevive3d.com/"}}
   </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6B8G2VRHWQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6B8G2VRHWQ');
+
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('utm_medium') === 'qr') {
+      gtag('event', 'qr_visit', {
+        qr_source: params.get('utm_source') || 'unknown',
+        qr_campaign: params.get('utm_campaign') || 'unknown'
+      });
+    }
+  </script>
 </head>
 <body><main>
   <a class="brand" href="/">RETRO REVIVE 3D</a>
